@@ -6,8 +6,10 @@ In this wiki I will attempt to provide as much information as I can on this dist
 # FAQ:
 
      Q: What are the system requirements for this linux distro?
-     A:I was able to get it to run on with 512 mb of ram(you can get away with a bit less but it won't be usable)
-       16mb of vram and 1ghz proccessor. It requires 8.6 gigabytes of storage to install.
+     A:The reccomended specs are 1Ghz 64 bit proccessor or more 1 gb or ram and a 16GB drive.
+      
+       But bare minimum is 512 mb of ram(you can get away with a bit less but it won't be usable)
+       and a 1Ghz proccessor. It requires 8.6GB of storage to install.
 
     Q: How much space does EclipsedOS use after installation and updates?
     A: It takes up 5.4 gigabytes after an installation and a full update.
