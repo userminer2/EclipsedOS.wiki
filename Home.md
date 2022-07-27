@@ -13,5 +13,5 @@ In this wiki I will attempt to provide as much information as I can on this dist
     A: It takes up 5.4 gigabytes after an installation and a full update.
 
     Q: Do chromeOS media keys work?
-    A: Yes they do you have to go to (settings manager > keyboard > Layout) and then change the keyboard model from 
-       "Generic 105-key pc(intl.)" to "Chromebook". 
+    A: Yes they do you have to go to (settings manager > keyboard > Layout) and then change the keyboard model
+       from "Generic 105-key pc(intl.)" to "Chromebook". 
